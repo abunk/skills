@@ -18,6 +18,7 @@ Skills (`skills/<name>/SKILL.md`) and system prompts (`prompts/system/`) for cod
 
 ## Texts for humans
 Applies to every text a person reads (commit message, PR title and body, README entry, code comment, final reply). Edit only text you wrote or changed.
+- Write commit messages, PR titles and bodies, and repo files in English, even when a global rule names another language. The final reply follows the user's language.
 - Name the fact. Cut puffery ("pivotal", "testament", "showcase"), promotional words, vague attributions ("experts say") and generic conclusions.
 - Write "is" or "has" for "serves as" or "boasts", "use" for "utilize" or "leverage", the actor in active voice, and the mechanism or number instead of the feeling ("fails the build", not "stays close at hand").
 - Cut chatbot phrases ("Certainly!", "I hope this helps"), stacked hedges and filler ("it is important to note").
