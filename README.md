@@ -11,6 +11,7 @@
 **Model-invoked**
 
 - **[agents-prompt](./skills/agents-prompt/SKILL.md)**: Build an agent prompt in the fixed four-block template (Goal with optional Steps, Return Format, Warnings, Context Dump). Use whenever the user asks for a prompt from the template, a prompt, brief or task for an agent or subagent.
+- **[rule-review](./skills/rule-review/SKILL.md)**: Reviews the user and project rules loaded in context in three passes (inventory, contradictions, hard rules as suggestions). Use on "review rules", "rule review", "which rules apply", "where does this behavior come from", and after model switches. Changes no file.
 
 ### System prompts
 
