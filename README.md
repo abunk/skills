@@ -15,7 +15,19 @@
 
 ### System prompts
 
-- **[global-claude](./prompts/system/global-claude.md)**: A project-neutral global `CLAUDE.md` for Claude Code (entry classification, the CASE workflow with a plan approval gate, safety guardrails, output standards). Copy it to `~/.claude/CLAUDE.md`, after backing up any file already there.
+#### global-claude (Claude Code)
+
+- **[global-claude](./prompts/system/global-claude.md)**: A project-neutral global `CLAUDE.md` for Claude Code (entry classification, the CASE workflow with a plan approval gate, safety guardrails, output standards).
+
+**How to use it.** Run this from the repository root. It backs up an existing `~/.claude/CLAUDE.md` under a timestamped name, then replaces it:
+
+```sh
+mkdir -p ~/.claude
+[ -f ~/.claude/CLAUDE.md ] && cp ~/.claude/CLAUDE.md ~/.claude/CLAUDE.md.bak-$(date +%Y%m%d%H%M%S)
+cp prompts/system/global-claude.md ~/.claude/CLAUDE.md
+```
+
+#### omp-system-prompt (omp)
 
 Customizing for [omp.sh](https://github.com/can1357/oh-my-pi), not a skill.
 

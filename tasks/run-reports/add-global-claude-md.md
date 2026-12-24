@@ -15,3 +15,11 @@ An isolated subagent ran these checks and passed all four acceptance criteria. P
 
 ## Resources
 Verification subagent: 44826 tokens, 3 tool calls, 34 s. Token use of the main session was not measured.
+
+## Follow-up: README sections and copy instructions
+| Command | Exit | Output |
+|---|---|---|
+| `git diff --check` | 0 | none |
+| README snippet with a temporary `HOME`, empty and with an existing file | 0 | existing content kept in `CLAUDE.md.bak-<timestamp>`, `cmp` exit 0 |
+
+A second isolated subagent passed the change (39259 tokens, 3 tool calls, 26 s). GitHub rendering was not checked.
