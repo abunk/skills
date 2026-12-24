@@ -15,6 +15,8 @@
 
 ### System prompts
 
+- **[global-claude](./prompts/system/global-claude.md)**: A project-neutral global `CLAUDE.md` for Claude Code (entry classification, the CASE workflow with a plan approval gate, safety guardrails, output standards). Copy it to `~/.claude/CLAUDE.md`, after backing up any file already there.
+
 Customizing for [omp.sh](https://github.com/can1357/oh-my-pi), not a skill.
 
 - **[omp-system-prompt](./prompts/system/omp-system-prompt.md)** (WIP): A collaboration-focused system prompt (honesty, understand before acting, smallest sensible change, reversibility, evidence). Adopting it replaces the instruction block of the system prompt that omp ships with. The file is a work in progress and its wording may still change.
