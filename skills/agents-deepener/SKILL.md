@@ -34,36 +34,42 @@ I want a deeper version of this task description, not a bigger one. {TYPE_NOTE}
 {INPUT}
 </input>
 
-Before rewriting it, answer four questions:
+Before rewriting it, it usually helps to name in one line, as a verb, what the result is meant to achieve (convince, decide, teach, ...), marked as an assumption if the text does not say. The line sharpens the rewrite, it does not widen it; if another task seems to serve the goal better, a short note next to it is enough.
+
+Then answer four questions:
 1. What would a top professional in this field do here that the text is not asking for?
 2. What is the rawest material (original data, primary sources) this professional would start from, instead of already processed information?
 3. Which specific methods and tools would this professional use?
-4. What, besides you and me, would show that the result is correct?
+4. What, besides you and me, would show that the result is correct? A program or tool usually makes the strongest check, a fresh session the next best, because the session that produced a result tends to judge it poorly. Where "good" is subjective, examples the author has already graded or corrected often help such a judge more than a description.
 
 Then rewrite the original text so it asks for exactly these things.
 
 Rules:
-- Output only the four answers, the rewritten text and the list of changes. Do NOT carry out the task described in the text.
+- Output only the goal line, the four answers, the rewritten text and the list of changes. Do NOT carry out the task described in the text.
 - Keep the original's structure (for prompts: Goal, Return Format, Warnings, Context Dump); extend it.
 - Name only sources, datasets and tools you can point to; mark anything unverifiable or inaccessible as an assumption.
+- Consider writing what an expert would do instead of adding "You are an expert ...": such a sentence tends to add no method. A role line can still help to set scope, audience or tone.
 - Deeper, not bigger: targeted changes, no full rewrite, at most ~30% longer than the original.
 
 Return format:
+## Goal line
+<goal line>
 ## Answers
 1. … 2. … 3. … 4. …
 ## Rewritten text
 <text>…</text>
 ## Changes
-- <change> (<section>): question <1–4>
+- <change> (<section>): goal or question <1–4>
 ```
 
 ## Step 2 — Review [own]
 
 Check the subagent's output yourself. Label every point finding (evidenced), assumption or opinion. Done when every check below has a result.
 
+- Goal line: supported by the original or marked as an assumption?
 - Q1: real depth or just more scope?
 - Q2/Q3: do the named data, sources and tools exist, and can the executing agent use them? Verify by cheap search; else assumption.
-- Q4: is the check independent of model and author, and executable?
+- Q4: is the check executable and as independent of model and author as the task allows? A fresh session is weaker than a tool; graded examples calibrate a judge, they do not replace it.
 - Original vs. rewrite, section by section: structure kept, nothing requested lost, length within ~30%, no new assumptions or scope creep.
 - New mandatory steps: fit every case the original allows, proportionate, safe to carry out.
 
@@ -71,7 +77,7 @@ Raise only real findings; "fine as it is" is valid. Give each proposed correctio
 
 ## Step 3 — Present, approval gate
 
-Show: (1) the four answers, (2) the rewritten text, (3) findings with proposed corrections plus a short "Unchanged" list. Ask which corrections to apply; continue only after approval.
+Show: (1) the goal line and the four answers, (2) the rewritten text, (3) findings with proposed corrections plus a short "Unchanged" list. Ask which corrections to apply; continue only after approval.
 
 ## Step 4 — Finalize
 
@@ -83,4 +89,4 @@ Apply only approved corrections; show the final text in a code block. Offer, act
 
 ## Step 5 — Independent check (only after b or c) [own]
 
-Spawn a separate subagent that sees ONLY the result(s) and the Q4 acceptance criteria, never the creation process. Report its verdict per criterion. For (c), judge both results against the same criteria and state plainly if the original was as good.
+Spawn a separate subagent that sees ONLY the result(s) and the Q4 acceptance criteria (with any graded examples), never the creation process. Report its verdict per criterion. For (c), judge both results against the same criteria and state plainly if the original was as good.
