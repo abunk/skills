@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Makes ONE finished task description (prompt built with the agent prompt template: Goal, Return Format, Warnings, Context Dump; skill source text; or other instructions) *deeper, not bigger*, reviews it, and returns it for approval.
 
-Source: Felix Rieseberg, "How to be more ambitious: A tutorial for humans with models" (felixrieseberg.com, 2026-10-13). The four questions paraphrase his prompt; only its opening ("Before rewriting it: (1) say what a top professional in this field would do here that I'm not asking for;") is verbatim. Steps marked [own] are additions. He gives no measurements; present the benefit as his experience. The goal line, the notes in question 4 and the role hint also draw on his interview with Nate Herk (youtu.be/WAgDpy3XecM, 2026-12-26); they are suggestions.
+Source: Felix Rieseberg, "How to be more ambitious: A tutorial for humans with models" (felixrieseberg.com, 2026-10-13). The four questions paraphrase his prompt; only its opening ("Before rewriting it: (1) say what a top professional in this field would do here that I'm not asking for;") is verbatim. Steps marked [own] are additions. He gives no measurements; present the benefit as his experience.
 
 ## Rules
 
