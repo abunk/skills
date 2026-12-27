@@ -1,5 +1,21 @@
 # Skills
 
+## Installation
+
+The skills are installed with the [`skills` CLI](https://github.com/vercel-labs/skills) (`npx skills`), which needs Node.js 22.20 or newer.
+
+```sh
+# Choose skills, agents and scope (project or global) interactively
+npx skills@latest add abunk/skills
+
+# Install one skill for all your projects, here for Claude Code
+npx skills@latest add abunk/skills --skill agents-deepener -g -a claude-code
+
+# Update globally installed skills (without -g, a project's skills may be updated instead).
+# This overwrites local edits to the installed files.
+npx skills@latest update -g
+```
+
 ## Reference
 
 ### Engineering
